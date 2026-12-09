@@ -5,7 +5,6 @@ IE 7615 — Deep Learning for AI
 Rishi Raj Kuleri · Giastina Morano · Sujita Godishala
 
 ## Contents
-- [Runnable notebook](Notebooks/Milestone_4_Final_Evaluation.ipynb): final evaluation code without saved outputs.
 - [Executed notebook](Notebooks/Milestone_4_Final_Evaluation_Executed.ipynb): saved execution counts, logs, numerical outputs and tables. The four inline PNGs are stored separately in Figures.
 - [Evaluation tables](Evaluation/Tables/): summary CSVs transcribed from displayed notebook results, rounded to displayed precision rather than original full-precision Colab exports.
 - [Figures](Evaluation/Figures/): PNGs extracted directly from the executed notebook's displayed figures, not necessarily the resolution of the original Colab file exports.
