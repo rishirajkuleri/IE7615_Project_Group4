@@ -30,7 +30,4 @@ Evaluate text-to-image quality across Stable Diffusion model versions and classi
 ## Interpreting results
 The committed `milestone3_metrics.csv` records `sd15_g3` with **499 images, 1 black image excluded, FID 94.71, and Inception Score 16.52 ± 1.76**. See the CSV and other evaluation files for the measured results; do not infer missing configuration scores from this one row.
 
-## Output archive vs Drive
-Original Drive paths include `outputs/milestone3/generated/` and `outputs/milestone3/evaluation/`, with four configuration-specific subfolders and a combined evaluation folder. GitHub stores notebooks, charts, metrics, and ZIP archives, but individual generated/evaluation images are **not verified as individually mirrored**. The source output tree remains in the [shared Drive](https://drive.google.com/drive/folders/1OWZNp0JQjZ6Hz4OqREzrCs7lntTIkgDx?usp=drive_link).
-
 Milestone 4 uses the findings to select evaluated demonstration settings; it should not be interpreted as training a new diffusion model.
