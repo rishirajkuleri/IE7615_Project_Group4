@@ -25,9 +25,6 @@ The guidance sweep compares CFG guidance scales **1, 3, 5, 7.5, 10, and 15**. Th
 4. Point the notebook at the prompt CSVs and run cells in order.
 5. Compare generated images to the experiment logs. Stochastic image generation and hardware/library versions can affect exact pixel results.
 
-## Output locations and completeness
-The shared project Drive uses `outputs/milestone2/baseline/`, `outputs/milestone2/guidance_sweep/`, and `outputs/milestone2/schedule_sweep/`. The original Drive listing contained **20 baseline images, 125 guidance-sweep items, and 66 schedule-sweep items**. These are **not individually mirrored here**; the existing `milestone2.zip` must not be assumed to contain every image. See [shared project Drive](https://drive.google.com/drive/folders/1OWZNp0JQjZ6Hz4OqREzrCs7lntTIkgDx?usp=drive_link) for the original output hierarchy.
-
 ## Notes
 - This milestone is an experimental comparison, not model fine-tuning.
 - Two very small PNGs in the original Drive baseline and several 842-byte guidance images may represent failed/blank generations; inspect before interpreting results.
